@@ -1,0 +1,8 @@
+{
+  "name": "cs-teaching",
+  "version": "1.0.0",
+  "description": "Create assignments, grade submissions with a rubric, and test handouts on a simulated student. Course conventions come from each course repo's CLAUDE.md.",
+  "author": {
+    "name": "Matan Fchima"
+  }
+}

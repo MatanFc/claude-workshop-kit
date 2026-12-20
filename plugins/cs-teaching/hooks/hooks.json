@@ -1,0 +1,13 @@
+{
+  "description": "Keep the student-simulator subagent out of the course repository",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Edit|Write|Glob|Grep|Bash",
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard_simulator.py\"" }
+        ]
+      }
+    ]
+  }
+}
